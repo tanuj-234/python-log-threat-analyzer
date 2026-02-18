@@ -1,6 +1,6 @@
 # Apache Log Threat Analyzer
 
-A Python-based security log analysis tool designed to detect potential brute-force login attempts from Apache access logs.
+A Python based security log analysis tool designed to detect potential brute force login attempts from Apache access logs.
 
 This project simulates basic Security Operations Center (SOC) analysis by identifying suspicious IP addresses based on repeated failed authentication attempts.
 
@@ -9,9 +9,9 @@ This project simulates basic Security Operations Center (SOC) analysis by identi
 ## Overview
 
 Web servers generate access logs for every request received.  
-This tool parses Apache-style log files and identifies IP addresses with excessive failed login attempts (HTTP 401 responses).
+This tool parses Apache style log files and identifies IP addresses with excessive failed login attempts (HTTP 401 responses).
 
-The analyzer applies threshold-based detection logic to flag potential brute-force activity.
+The analyzer applies threshold based detection logic to flag potential brute force activity.
 
 ---
 
@@ -55,11 +55,12 @@ Where:
    APACHE LOG ANALYSIS REPORT
 ==============================
 
-Total Failed Login Attempts: 5
+Total Failed Login Attempts: 7
 
 Suspicious IP Addresses:
 ------------------------------
-[ALERT] 192.168.1.45 - 3 failed attempts
+[ALERT] 192.168.1.45 - 4 failed attempts
+[ALERT] 10.0.0.3 - 3 failed attempts
 ------------------------------
 ```
 
